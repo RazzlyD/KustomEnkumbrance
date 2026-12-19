@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "kustomenkumbrance",
+	"version": "${version}",
+	"name": "KustomEnkumbrance",
+	"description": "Adds a simple yet highly configurable weight/encumbering system to Minecraft!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/kustomenkumbrance/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"kustomenkumbrance.KustomEnkumbrance"
+
+		],
+		"client": [
+			"kustomenkumbrance.KustomEnkumbranceClient"
+
+		],
+		"modmenu": [
+			"kustomenkumbrance.KustomEnkumbranceModMenu"
+		]
+	},
+	"mixins": [
+		"kustomenkumbrance.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	}
+}
