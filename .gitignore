@@ -1,7 +1,12 @@
-
+# Gradle
 .gradle/
 build/
-out/
-run/
+
 .idea/
 *.iml
+out/
+
+run/
+
+.DS_Store
+Thumbs.db

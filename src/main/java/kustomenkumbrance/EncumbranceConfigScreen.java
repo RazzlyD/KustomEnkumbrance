@@ -31,7 +31,6 @@ public class EncumbranceConfigScreen {
 
         ConfigEntryBuilder entries = builder.entryBuilder();
 
-        // Create the item weights category.
         ConfigCategory itemWeights = builder.getOrCreateCategory(
                 Text.literal("Item Weights")
         );
@@ -52,7 +51,7 @@ public class EncumbranceConfigScreen {
                 EncumbranceConfigScreen::saveWeightEntries,
                 ArrayList::new
         ));
-        // Master enable toggle.
+
         general.addEntry(
                 entries.startBooleanToggle(
                                 Text.literal("Enkumbrance Masterswitch"),
@@ -68,7 +67,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Speed loss threshold.
         general.addEntry(
                 entries.startDoubleField(
                                 Text.literal("Speed Loss Threshold"),
@@ -86,7 +84,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Maximum speed reduction.
         general.addEntry(
                 entries.startDoubleField(
                                 Text.literal("Max Speed Reduction (%)"),
@@ -104,7 +101,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // HUD visibility toggle.
         general.addEntry(
                 entries.startBooleanToggle(
                                 Text.literal("Enkumbrance HUD Icon Toggle"),
@@ -120,7 +116,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Indicator position.
         general.addEntry(
                 entries.startEnumSelector(
                                 Text.literal("Indicator Position"),
@@ -140,7 +135,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Horizontal HUD offset.
         general.addEntry(
                 entries.startIntField(
                                 Text.literal("Horizontal Offset (X)"),
@@ -158,7 +152,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Vertical HUD offset.
         general.addEntry(
                 entries.startIntField(
                                 Text.literal("Vertical Offset (Y)"),
@@ -176,7 +169,6 @@ public class EncumbranceConfigScreen {
                         .build()
         );
 
-        // Item tooltip visibility.
         general.addEntry(
                 entries.startBooleanToggle(
                                 Text.literal("Show Item Weight Tooltips"),

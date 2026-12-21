@@ -61,6 +61,13 @@ listing is the same as it is for items:
     {"minecraft:logs": 3.0, "minecraft:axolotl_food": 0.5, "minecraft:dragon_immune": 8.3}
 
 
+## Requirements
+
+Minecraft 1.21.1
+Fabric Loader 0.20.1 or later
+Fabric API 0.116.19+1.21.1
+
+
 ## License
 
 This project is licensed under the MIT Licence. 

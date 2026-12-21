@@ -83,7 +83,6 @@ public class EncumbranceManager {
     }
     public static double getItemWeight(ItemStack stack) {
 
-        // First, check for an explicit item weight.
         String itemId = Registries.ITEM.getId(stack.getItem()).toString();
 
         Double itemWeight = KustomEnkumbrance.CONFIG.items.get(itemId);

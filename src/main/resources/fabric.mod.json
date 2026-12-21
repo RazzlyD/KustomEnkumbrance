@@ -3,15 +3,15 @@
 	"id": "kustomenkumbrance",
 	"version": "${version}",
 	"name": "KustomEnkumbrance",
-	"description": "Adds a simple yet highly configurable weight/encumbering system to Minecraft!",
+	"description": "Adds a simple, highly configurable weight/encumbering system to Minecraft!",
 	"authors": [
 		"RazzlyD"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/RazzlyD/KustomEnkumbrance",
+		"issues": "https://github.com/RazzlyD/KustomEnkumbrance/issues"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/kustomenkumbrance/icon.png",
 	"environment": "*",
 	"entrypoints": {
