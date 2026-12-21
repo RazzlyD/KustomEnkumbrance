@@ -36,7 +36,6 @@ public class EncumbranceConfigScreen {
                 Text.literal("Item Weights")
         );
 
-// Combine item and tag weights into one editable list.
         List<WeightEntry> weightEntries = new ArrayList<>();
 
         new TreeMap<>(KustomEnkumbrance.CONFIG.items)
@@ -51,7 +50,7 @@ public class EncumbranceConfigScreen {
                 Text.literal("Item and Tag Weights"),
                 weightEntries,
                 EncumbranceConfigScreen::saveWeightEntries,
-                () -> new ArrayList<>(weightEntries)
+                ArrayList::new
         ));
         // Master enable toggle.
         general.addEntry(

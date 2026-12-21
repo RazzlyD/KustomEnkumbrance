@@ -1,5 +1,6 @@
-
 package kustomenkumbrance;
+
+import java.util.Objects;
 
 public class WeightEntry {
     private String id;
@@ -24,5 +25,19 @@ public class WeightEntry {
 
     public void setWeight(String weight) {
         this.weight = weight;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof WeightEntry other)) return false;
+
+        return Objects.equals(id, other.id)
+                && Objects.equals(weight, other.weight);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id, weight);
     }
 }

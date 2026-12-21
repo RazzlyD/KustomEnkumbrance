@@ -42,4 +42,5 @@ public class WeightListEntry extends AbstractListListEntry<
     public WeightListEntry self() {
         return this;
     }
+
 }

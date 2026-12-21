@@ -8,9 +8,9 @@ public class EncumbranceConfig {
 
     public boolean enabled = true;
 
-    public double maxSpeedReduction = 0.65;
+    public double maxSpeedReduction = 1.0;
 
-    public double speedLossThreshold = 40.0;
+    public double speedLossThreshold = 0.0;
 
     public Map<String, Double> items = new HashMap<>();
     public Map<String, Double> tags = new HashMap<>();
