@@ -3,8 +3,8 @@ package kustomenkumbrance;
 import java.util.Objects;
 
 public class WeightEntry {
-    private String id;
-    private String weight;
+    private final String id;
+    private final String weight;
 
     public WeightEntry(String id, String weight) {
         this.id = id;
