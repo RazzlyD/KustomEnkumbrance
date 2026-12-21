@@ -19,14 +19,6 @@ public class WeightEntry {
         return weight;
     }
 
-    public void setId(String id) {
-        this.id = id;
-    }
-
-    public void setWeight(String weight) {
-        this.weight = weight;
-    }
-
     @Override
     public boolean equals(Object obj) {
         if (this == obj) return true;
