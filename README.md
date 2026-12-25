@@ -14,7 +14,7 @@ The mod utilises the GENERIC_MOVEMENT_SPEED attribute for its function. May not 
 
 ## Configuration
 
-This mod can be configured using Mod Menu, or optionally the "enkumbered.json" config file if you really hate yourself. Mod Menu configuration is easy and obvious, json config guide is below. Guide to configuring items is below the json config guide.
+This mod can be configured using Mod Menu, or optionally the "enkumbered.json" config file. Mod Menu configuration is easy and obvious, json config guide is below. Guide to configuring items is below the json config guide.
 
 ### JSON Configuration
 
@@ -22,7 +22,7 @@ This mod can be configured using Mod Menu, or optionally the "enkumbered.json" c
 
 "maxSpeedReduction": value from 0.0 to 1.0. represents the maximum applicable speed penalty from the mod, in %. 0.0 (0%)= full movement speed at max penalty, 1.0 (100%) = no movement at all at maximum penalty
 
-"speedLossThreshold": the value, from 0.0 to 1.0 (representing 1-100), that encumbrance score must reach before speed penalties begin. 0.0 = movement speed penalties begin immediately, 0.5 = movement speed penalties begin at 50/100 encumbrance, 1.0 = movement speed penalties are never incurred (what's the point?)
+"speedLossThreshold": the value, from 0.0 to 1.0 (representing 1-100), that encumbrance score must reach before speed penalties begin. 0.0 = movement speed penalties begin immediately, 0.5 = movement speed penalties begin at 50/100 encumbrance, 1.0 = movement speed penalties are never incurred
 
 "showTooltip": toggles the showing of the "Encumbering" tooltip and weight of configured items under their name in game. "true" = tooltips shown, "false" = tooltip hidden.
 
